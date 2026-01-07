@@ -1,0 +1,164 @@
+/* Menu.css */
+
+.menu {
+  padding: 50px 20px;
+  background-color: #1a1a1a;
+  color: #fff;
+  text-align: center;
+}
+
+.menu h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.menu-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  background-color: #111;
+  width: 220px;
+  padding: 15px;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px #ff1a1a, 0 0 25px #ffd700;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+}
+
+.price {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.rating {
+  margin-bottom: 10px;
+}
+
+.description p {
+  margin: 3px 0;
+}
+
+.order-btn {
+  margin-top: 10px;
+  padding: 8px 15px;
+  background-color: #ff1a1a;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.order-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #ff1a1a, 0 0 20px #ffd700;
+}
+
+/* Slider buttons for mobile */
+.slider-buttons {
+  display: none;
+  margin-top: 20px;
+  gap: 20px;
+}
+
+.slider-buttons button {
+  padding: 8px 12px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #ff1a1a;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .menu-cards {
+    flex-wrap: nowrap;
+    overflow: hidden;
+  }
+
+  .card {
+    display: none; /* hide all initially */
+  }
+
+  .card.visible {
+    display: block;
+  }
+
+  .slider-buttons {
+    display: flex;
+    justify-content: center;
+  }
+}
+
+
+/* =========================
+   Menu Section
+========================= */
+.menu-section {
+  padding: 60px 40px;
+  background-color: #111;
+}
+
+.menu-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 كروت في الصف على الديسكتوب */
+  gap: 30px;
+}
+
+.menu-card {
+  background-color: rgba(0,0,0,0.6); /* كارت شفاف */
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(255,26,26,0.5), 0 0 15px rgba(255,215,0,0.5);
+}
+
+.menu-card img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  object-fit: cover;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .menu-cards {
+    grid-template-columns: 1fr; /* كارت واحد في الصف على الموبايل */
+  }
+}
+
+.menu-cards {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+}
+
+.menu-card {
+  min-width: 250px; /* حجم الكارت على الموبايل */
+  flex: 0 0 auto;
+}

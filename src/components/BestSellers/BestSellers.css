@@ -1,0 +1,93 @@
+.best-sellers {
+  padding: 80px 40px;
+  background-color: #0d0d0d;
+  color: #fff;
+}
+
+.best-sellers h2 {
+  text-align: center;
+  font-size: 2.8rem;
+  margin-bottom: 50px;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 كروت على الديسكتوب */
+  gap: 30px;
+}
+
+/* كارت البرجر */
+.burger-card {
+  background-color: #1a1a1a;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.burger-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(255, 26, 26, 0.5);
+}
+
+.burger-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.burger-card img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 20px rgba(255, 215, 0, 0.5);
+}
+
+.burger-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.burger-card .price {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.burger-card .rating {
+  margin-bottom: 10px;
+  color: #ffd700;
+}
+
+.burger-card .description {
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+/* زرار */
+.burger-card button {
+  padding: 10px 25px;
+  font-size: 1.1rem;
+  background-color: #ff1a1a;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #fff;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.burger-card button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #ff1a1a, 0 0 35px #ffd700;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .cards-container {
+    grid-template-columns: repeat(2, 1fr); /* 2 كروت على التابلت */
+  }
+}
+
+@media (max-width: 768px) {
+  .cards-container {
+    grid-template-columns: 1fr; /* كارت واحد على الموبايل */
+  }
+}

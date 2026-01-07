@@ -1,0 +1,87 @@
+.special-offers {
+  padding: 80px 40px;
+  background: linear-gradient(135deg, #1a1a1a, #ff1a1a);
+  color: #fff;
+  text-align: center;
+}
+
+.special-offers h2 {
+  font-size: 2.8rem;
+  margin-bottom: 50px;
+}
+
+.offers-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Desktop: 4 كروت */
+  gap: 30px;
+}
+
+/* كارت العرض */
+.offer-card {
+  background-color: #0d0d0d;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.offer-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(255, 26, 26, 0.5);
+}
+
+.offer-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.offer-card img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 20px rgba(255, 215, 0, 0.5);
+}
+
+.offer-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.offer-card .description {
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.offer-card .price {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.offer-card button {
+  padding: 10px 25px;
+  font-size: 1.1rem;
+  background-color: #ffd700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #000;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.offer-card button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #ffd700, 0 0 35px #ff1a1a;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .offers-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .offers-container {
+    grid-template-columns: 1fr;
+  }
+}

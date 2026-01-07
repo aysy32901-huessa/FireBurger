@@ -1,0 +1,132 @@
+/* ========================
+   Hero Section
+======================== */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 40px;
+  gap: 60px;
+  flex-wrap: wrap;
+  min-height: 80vh;
+  background-color: #0a0f2f; /* Dark Mode Background */
+}
+
+/* ------------------------
+   Hero Image
+------------------------ */
+.hero-image img {
+  width: 100%;
+  max-width: 550px;       
+  height: auto;
+  border-radius: 25px;    
+  object-fit: cover;      
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-image img:hover {
+  transform: scale(1.08); 
+  box-shadow: 0 15px 35px rgba(255, 26, 26, 0.6); 
+}
+
+/* ------------------------
+   Hero Text (الكارت الشفاف)
+------------------------ */
+.hero-text {
+  flex: 1;
+  min-width: 300px;
+  background-color: rgba(0, 0, 0, 0.5); /* كارت شفاف */
+  padding: 30px 25px;
+  border-radius: 15px;
+  text-align: left;
+  color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect للكارت */
+.hero-text:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(255, 26, 26, 0.5), 0 0 15px rgba(255, 215, 0, 0.5);
+}
+
+/* العناوين والفقرات داخل الكارت */
+.hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: #ff1a1a;
+  transition: text-shadow 0.3s ease;
+}
+
+.hero-text h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #ffd700;
+  transition: text-shadow 0.3s ease;
+}
+
+.hero-text h3 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #00ffcc;
+  transition: text-shadow 0.3s ease;
+}
+
+.hero-text p {
+  font-size: 1.25rem;
+  margin-bottom: 20px;
+  line-height: 1.6;
+  transition: text-shadow 0.3s ease;
+}
+
+/* Hover تأثير إضاءة للنصوص */
+.hero-text h1:hover,
+.hero-text h2:hover,
+.hero-text h3:hover,
+.hero-text p:hover {
+  text-shadow: 0 0 10px #ff1a1a, 0 0 20px #ffd700;
+}
+
+/* ------------------------
+   Hero Button
+------------------------ */
+.hero-btn {
+  padding: 12px 25px;
+  font-size: 1.1rem;
+  background-color: #ff1a1a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease, background-color 0.2s ease;
+}
+
+.hero-btn:hover {
+  transform: scale(1.05);
+  background-color: #e60000;
+  box-shadow: 0 0 15px #ff1a1a, 0 0 30px #ffd700;
+}
+
+/* تعديل Hero Text على الموبايل */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    padding: 20px 15px; /* تصغير البادينج على الموبايل */
+    gap: 20px;
+  }
+
+  .hero-text {
+    width: 100%; /* يأخذ عرض كامل الشاشة */
+    max-width: 90%; /* يترك مسافة صغيرة من الأطراف */
+    margin: 0 auto; /* توسيط الكارت */
+    padding: 20px; /* ضبط البادينج داخل الكارت */
+    box-sizing: border-box; /* يجعل البادينج محسوب مع العرض */
+  }
+
+  .hero-text h1,
+  .hero-text h2,
+  .hero-text h3,
+  .hero-text p {
+    text-align: center; /* توسيط النصوص داخل الكارت */
+  }
+}

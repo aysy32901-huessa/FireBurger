@@ -1,0 +1,191 @@
+/* ImageTextSection.css */
+
+.image-text-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* الصورة على الشمال والنص على اليمين */
+  padding: 150px 40px 50px 40px; /* زيادة المسافة من فوق لتباعد عن Menu */
+  gap: 60px;
+  flex-wrap: wrap;
+  background-color: #0d0d0d; /* خلفية داكنة متناسقة */
+}
+
+.image-container img {
+  width: 600px; /* كبرنا الصورة */
+  max-width: 100%;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+.text-container {
+  max-width: 600px; /* مساحة أكبر للنصوص */
+  text-align: left;
+}
+
+.text-container h2 {
+  margin-bottom: 20px;
+  font-size: 2.5rem; /* كبرنا الفونت */
+  color: #ffffff;
+}
+
+.text-container p {
+  margin: 10px 0;
+  font-size: 1.3rem; /* كبرنا الفونت */
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+/* Hover Text Glow */
+.text-container p:hover,
+.text-container h2:hover {
+  text-shadow: 0 0 10px #ff1a1a, 0 0 20px #ffd700;
+}
+
+.text-btn {
+  margin-top: 25px;
+  padding: 15px 35px;
+  font-size: 1.3rem; /* كبر حجم الزرار */
+  background-color: #ff1a1a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.text-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #ff1a1a, 0 0 40px #ffd700;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .image-text-section {
+    flex-direction: column; /* الصورة فوق والنص تحت */
+    text-align: center;
+    gap: 40px;
+    padding-top: 80px; /* مسافة من Menu أقل على الموبايل */
+  }
+
+  .text-container {
+    max-width: 100%;
+  }
+
+  .image-container img {
+    width: 100%;
+  }
+
+  .text-container h2 {
+    font-size: 2rem;
+  }
+
+  .text-container p {
+    font-size: 1.1rem;
+  }
+
+  .text-btn {
+    font-size: 1.2rem;
+    padding: 12px 25px;
+  }
+}
+
+
+
+/* ImageTextSection.css - تعديل الهوفر للصور */
+
+.image-text-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 150px 40px 50px 40px;
+  gap: 60px;
+  flex-wrap: wrap;
+  background-color: #0d0d0d;
+}
+
+.image-container img {
+  width: 600px;
+  max-width: 100%;
+  border-radius: 15px;
+  object-fit: cover;
+  transition: transform 0.4s ease, box-shadow 0.4s ease; /* Smooth hover */
+}
+
+/* Hover effect للصورة */
+.image-container img:hover {
+  transform: scale(1.05); /* تكبير شويه */
+  box-shadow: 0 10px 30px rgba(255, 26, 26, 0.6), 0 0 20px rgba(255, 215, 0, 0.5);
+}
+
+/* نصوص */
+.text-container {
+  max-width: 600px;
+  text-align: left;
+}
+
+.text-container h2 {
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+  color: #ffffff;
+}
+
+.text-container p {
+  margin: 10px 0;
+  font-size: 1.3rem;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.text-container p:hover,
+.text-container h2:hover {
+  text-shadow: 0 0 10px #ff1a1a, 0 0 20px #ffd700;
+}
+
+/* زرار */
+.text-btn {
+  margin-top: 25px;
+  padding: 15px 35px;
+  font-size: 1.3rem;
+  background-color: #ff1a1a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.text-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #ff1a1a, 0 0 40px #ffd700;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .image-text-section {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+    padding-top: 80px;
+  }
+
+  .text-container {
+    max-width: 100%;
+  }
+
+  .image-container img {
+    width: 100%;
+  }
+
+  .text-container h2 {
+    font-size: 2rem;
+  }
+
+  .text-container p {
+    font-size: 1.1rem;
+  }
+
+  .text-btn {
+    font-size: 1.2rem;
+    padding: 12px 25px;
+  }
+}
